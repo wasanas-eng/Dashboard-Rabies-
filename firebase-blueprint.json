@@ -1,0 +1,17 @@
+{
+  "collections": {
+    "cases": {
+      "schema": {
+        "id": "string",
+        "provinceCode": "string",
+        "provinceName": "string",
+        "type": "string",
+        "typeName": "string",
+        "detail": "string",
+        "date": "string",
+        "pepCompleted": "boolean",
+        "commsCompleted": "boolean"
+      }
+    }
+  }
+}

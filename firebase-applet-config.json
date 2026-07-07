@@ -1,0 +1,11 @@
+{
+  "projectId": "dashboard-rabies",
+  "appId": "1:770979620469:web:45bbcc215b136cfe1d7a3c",
+  "apiKey": "AIzaSyCQBPU24KsmdPd7ZawBDpYM2nGZxZuSsJA",
+  "authDomain": "dashboard-rabies.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-rabiessurveillan-4c1e3951-5134-49c1-870f-b16766f1e490",
+  "storageBucket": "dashboard-rabies.firebasestorage.app",
+  "messagingSenderId": "770979620469",
+  "measurementId": "",
+  "oAuthClientId": "770979620469-lqthjdl8g2s43v0qtgccobgdplja3q9f.apps.googleusercontent.com"
+}

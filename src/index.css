@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-data: "Inter", sans-serif;
+
+  /* Custom palette matching CSS specs */
+  --color-primary: #006527;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #188038;
+  --color-on-primary-container: #d3ffd2;
+  --color-secondary: #0054cd;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #336ee7;
+  --color-on-secondary-container: #fefcff;
+  --color-tertiary: #98324f;
+  --color-background: #f8faf8;
+  --color-on-background: #191c1b;
+  --color-surface: #f8faf8;
+  --color-surface-container: #edeeec;
+  --color-surface-container-high: #e7e9e7;
+  --color-surface-container-low: #f2f4f2;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #6f7a6d;
+  --color-outline-variant: #becabb;
+  --color-critical-red: #D93025;
+  --color-warning-orange: #F29900;
+  --color-action-navy: #062E6F;
+  --color-info-light-blue: #E8F0FE;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Print Stylesheet for Meeting Presentations & PDF Exports */
+@media print {
+  /* Hide irrelevant elements for presentation */
+  aside,
+  #sidebar-container,
+  header,
+  footer,
+  .no-print,
+  button,
+  input,
+  select,
+  .md\:ml-72,
+  .fixed,
+  .absolute {
+    display: none !important;
+  }
+
+  /* Reset main container and layout constraints */
+  main,
+  .md\:ml-72 {
+    margin-left: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Show print-only header and details */
+  .print-only {
+    display: block !important;
+  }
+
+  /* Force elements to preserve background colors and chart fills */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Avoid page breaks inside dashboard cards, tables, or charts */
+  .bg-white {
+    background: #ffffff !important;
+    border: 1px solid #becabb !important;
+    box-shadow: none !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    margin-bottom: 1.5rem !important;
+    border-radius: 12px !important;
+    padding: 1.25rem !important;
+  }
+
+  /* Keep grid columns readable or wrap nicely */
+  .grid {
+    display: grid !important;
+    gap: 1.5rem !important;
+    page-break-inside: auto !important;
+  }
+
+  /* Force table headers and rows to stay together */
+  thead {
+    display: table-header-group !important;
+  }
+  
+  tr {
+    page-break-inside: avoid !important;
+  }
+
+  /* Set A4 Page margin and size */
+  @page {
+    size: A4 portrait;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+}
+
+/* Default state for print-only element during normal screen display */
+.print-only {
+  display: none;
+}
